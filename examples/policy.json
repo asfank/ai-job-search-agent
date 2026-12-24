@@ -1,0 +1,18 @@
+{
+  "country": "Canada",
+  "currency": "CAD",
+  "fixed_salary_floor": 52000,
+  "experience_years": 3.5,
+  "company_laptop_required": false,
+  "excluded_employers": [
+    "Example Current Employer",
+    "Example Restricted Client"
+  ],
+  "onsite_exceptions": [],
+  "role_families": [
+    "implementation",
+    "data_quality",
+    "customer_success",
+    "operations"
+  ]
+}

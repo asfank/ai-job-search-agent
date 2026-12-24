@@ -1,0 +1,123 @@
+[
+  {
+    "employer": "ExampleFlow",
+    "title": "Associate Implementation Consultant",
+    "requisition_id": "EF-101",
+    "official_url": "https://exampleflow.example/jobs/ef-101",
+    "application_url": "https://exampleflow.example/apply/ef-101",
+    "official_verified": true,
+    "open": true,
+    "employment": "permanent full-time",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "provided",
+    "salary_currency": "CAD",
+    "fixed_salary_max": 78000,
+    "role_family": "implementation",
+    "minimum_experience_years": 1,
+    "application_route": "official_form",
+    "route_verified": true,
+    "posted_date": "2026-12-23",
+    "deadline": "2026-12-26"
+  },
+  {
+    "employer": "ExampleAI",
+    "title": "Data Quality Analyst",
+    "requisition_id": "EA-202",
+    "official_url": "https://exampleai.example/jobs/ea-202",
+    "application_url": "https://exampleai.example/apply/ea-202",
+    "official_verified": true,
+    "open": true,
+    "employment": "permanent full-time",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "unknown",
+    "salary_currency": "",
+    "role_family": "data_quality",
+    "minimum_experience_years": 0,
+    "application_route": "official_form",
+    "route_verified": true
+  },
+  {
+    "employer": "ExampleAI",
+    "title": "Data Quality Analyst (Repost)",
+    "requisition_id": "EA-202",
+    "official_url": "https://exampleai.example/jobs/ea-202?utm_source=feed",
+    "application_url": "https://exampleai.example/apply/ea-202",
+    "official_verified": true,
+    "open": true,
+    "employment": "permanent full-time",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "unknown",
+    "role_family": "data_quality",
+    "minimum_experience_years": 0,
+    "application_route": "official_form",
+    "route_verified": true
+  },
+  {
+    "employer": "ExampleSystems",
+    "title": "Customer Success Specialist",
+    "requisition_id": "ES-303",
+    "official_url": "https://examplesystems.example/jobs/es-303",
+    "application_url": "https://examplesystems.example/apply/es-303",
+    "official_verified": true,
+    "open": true,
+    "employment": "permanent full-time",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "provided",
+    "role_family": "customer_success",
+    "minimum_experience_years": 1,
+    "application_route": "official_form",
+    "route_verified": true
+  },
+  {
+    "employer": "ExampleOps",
+    "title": "Operations Process Analyst",
+    "requisition_id": "EO-404",
+    "official_url": "https://exampleops.example/jobs/eo-404",
+    "application_url": "https://exampleops.example/apply/eo-404",
+    "official_verified": true,
+    "open": true,
+    "employment": "permanent full-time",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "provided",
+    "role_family": "operations",
+    "application_route": "official_form",
+    "route_verified": true,
+    "requires_human_verification": true,
+    "unanswered_required_questions": [
+      "Experience preparing operational reports"
+    ]
+  },
+  {
+    "employer": "ExampleGig",
+    "title": "Freelance Data Labeling Associate",
+    "requisition_id": "EG-505",
+    "official_url": "https://examplegig.example/jobs/eg-505",
+    "application_url": "https://examplegig.example/apply/eg-505",
+    "official_verified": true,
+    "open": true,
+    "employment": "freelance",
+    "work_mode": "remote",
+    "eligible_countries": [
+      "Canada"
+    ],
+    "equipment": "byod-only",
+    "role_family": "data_quality",
+    "application_route": "official_form",
+    "route_verified": true
+  }
+]
