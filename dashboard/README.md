@@ -2,8 +2,22 @@
 
 [Open the interactive public dashboard](https://job-agent-studio.plaidlark512.chatgpt.site)
 
-A browser-local synthetic demonstration of discovery, skill matching, question review, simulated submissions and follow-ups, receipts, scheduling and audit exports. It contains no real candidate or employer data and does not interact with real career portals or inboxes.
+The dashboard is a browser-local demonstration of the application's decision and execution model. It lets a reviewer discover fictional listings, inspect a synthetic profile's skills match, resolve sample questions, simulate submission and follow-up, review receipts and export an audit log.
+
+The public demo contains no real job data, credentials, resumes or private candidate settings. It does not call career portals, send email or run the Python runtime. The scheduler runs simulated cycles only while the browser is open.
 
 ## Run locally
 
-From dashboard/, run `python -m http.server 8000` and open the local address. Run `npm test` for the nine browser-independent workflow tests. The actual optional live adapters and authorization contract are in the root Python project.
+Serve this directory with a local static server (from the dashboard directory):
+
+```bash
+python -m http.server 8000
+```
+
+Open the displayed local address. To run the nine browser-independent workflow tests:
+
+```bash
+npm test
+```
+
+The actual optional browser/SMTP application adapters and authorization contract live in the root Python project. The demo and Python runtime are intentionally separate.

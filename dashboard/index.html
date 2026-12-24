@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive demonstration of an evidence-first AI job application workflow using synthetic data.">
+  <title>Job Agent Studio — Interactive Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="identity"><div class="brand-symbol"><span></span><span></span><span></span><span></span></div><div><strong>Job Agent</strong><small>STUDIO</small></div></div>
+      <div class="workspace-tag"><span class="workspace-dot"></span><div><strong>Demo workspace</strong><small>Candidate workflow</small></div></div>
+      <nav aria-label="Workspace navigation">
+        <button class="nav active" data-view="overview"><span class="nav-icon">▦</span>Overview</button>
+        <button class="nav" data-view="jobs"><span class="nav-icon">▤</span>Job discovery<span class="nav-count" id="nav-jobs">0</span></button>
+        <button class="nav" data-view="applications"><span class="nav-icon">✓</span>Applications<span class="nav-count" id="nav-apps">0</span></button>
+        <button class="nav" data-view="handoffs"><span class="nav-icon">!</span>Needs review<span class="nav-count warn" id="nav-holds">0</span></button>
+        <button class="nav" data-view="outreach"><span class="nav-icon">✉</span>Follow-ups</button>
+        <button class="nav" data-view="schedule"><span class="nav-icon">◷</span>Scheduler</button>
+        <button class="nav" data-view="activity"><span class="nav-icon">≋</span>Audit log</button>
+      </nav>
+      <div class="side-bottom">
+        <a class="github" href="https://github.com/asfank/ai-job-search-agent" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+        <div class="small-description">Evidence-led orchestration<br>Browser-only demonstration</div>
+        <button class="reset" id="reset">Reset demo</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="crumb"><button class="mobile-nav" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><span>Workspace</span><span class="slash">/</span><strong id="crumb">Overview</strong></div>
+        <span class="mode"><span class="status-dot"></span>Synthetic demo</span>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="demo-note"><div class="mini-icon">i</div><div><strong>Explore a complete application workflow.</strong> This dashboard uses fictional jobs and candidate data. All submissions and follow-ups are simulated.</div><a href="https://github.com/asfank/ai-job-search-agent" target="_blank" rel="noopener noreferrer">Python implementation</a></div>
+        <div id="view"></div>
+      </main>
+      <footer>Job Agent Studio · Portfolio demonstration · No external applications or emails are sent.</footer>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  <dialog id="job-dialog" aria-label="Job details"><div id="dialog-body"></div></dialog>
+</body>
+</html>

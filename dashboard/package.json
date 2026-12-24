@@ -1,0 +1,1 @@
+{"name":"job-agent-dashboard","private":true,"type":"module","scripts":{"test":"node --test workflow.test.js"}}

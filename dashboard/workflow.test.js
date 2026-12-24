@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {newState,counts,score,discover,apply,execute,resolve,followup,schedule,cycle} from './workflow.js';
+test('seeded pipeline is internally consistent',()=>{const s=newState();const c=counts(s);assert.equal(c.total,13);assert.equal(c.ready+c.submitted+c.hold+c.excluded+c.duplicate+c.unconfirmed,c.total)});
+test('match scores use only actual fictional skills',()=>{const s=newState();assert.equal(score(s.jobs[0],s.profile),100);s.profile.skills=[];assert.equal(score(s.jobs[0],s.profile),0)});
+test('discovery adds new records once',()=>{const s=newState();assert.equal(discover(s),5);assert.equal(discover(s),0);assert.equal(counts(s).total,18);assert.equal(counts(s).duplicate,2)});
+test('confirmed submission reserves and verifies receipt',()=>{const s=newState();assert.ok(apply(s,'FL-101'));assert.equal(s.jobs[0].status,'submitted');assert.equal(s.jobs[0].receipt,'DEMO-RCP-FL-101');assert.equal(apply(s,'FL-101'),false)});
+test('uncertain submission is never retried',()=>{const s=newState();assert.ok(apply(s,'FL-101',false));assert.equal(s.jobs[0].status,'unconfirmed');assert.equal(apply(s,'FL-101'),false)});
+test('execution skips holds and duplicates',()=>{const s=newState();assert.equal(execute(s),4);assert.equal(execute(s),0);assert.equal(counts(s).hold,3);assert.equal(counts(s).duplicate,1)});
+test('review requires exact fictional answer and never bypasses verification',()=>{const s=newState();let j=s.jobs.find(j=>j.id==='TR-144');assert.equal(resolve(s,j.id,'wrong'),false);assert.equal(resolve(s,j.id,j.answer),true);assert.equal(j.status,'ready');assert.equal(resolve(s,'CV-190','yes'),false)});
+test('follow-up requires confirmed receipt and is single-use',()=>{const s=newState();assert.equal(followup(s,'FL-101'),false);assert.ok(followup(s,'PR-208'));assert.equal(followup(s,'PR-208'),false)});
+test('schedule validates interval and runs a local workflow',()=>{const s=newState();assert.equal(schedule(s,true,5),false);assert.ok(schedule(s,true,30));assert.ok(s.nextRun>Date.now());assert.deepEqual(cycle(s),{discovered:5,submitted:6});assert.ok(schedule(s,false,30));assert.equal(s.nextRun,null)});
