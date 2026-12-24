@@ -4,6 +4,10 @@
 
 Discover openings, assess fit, prepare candidate-approved answers, execute reviewed application plans, and record positive receipts in a persistent ledger. The default is dry-run. Optional live adapters support compatible single-page career forms via Playwright and reviewed recruiting emails via authenticated SMTP.
 
+## Interactive dashboard
+
+**[Launch Job Agent Studio](https://job-agent-studio.plaidlark512.chatgpt.site)** — try the complete simulated workflow without signing in. Explore fictional job discovery, skill matching, application status, pending questions, follow-ups, a local scheduler and an audit log. The dashboard is a browser-local simulation, not connected to the live Python adapters. See [dashboard source and local setup](dashboard/README.md).
+
 ## What's implemented
 
 | Stage | Capability |
@@ -114,6 +118,7 @@ flowchart LR
 | `job_agent/runtime.py` | Discovery, approval gating, browser and mail adapters, durable ledger, recurrence |
 | `job_agent/demo.py` | Local synthetic mock ATS and complete workflow demonstration |
 | `tests/` | Screening, safety, receipt, duplicate, email and local integration tests |
+| `dashboard/` | Interactive synthetic dashboard and nine workflow tests |
 | `examples/` | Fictional inputs and schemas |
 | `workflows/live-configuration.md` | Local setup and explicit action contract |
 | `prompts/` | Reusable prompts for research, preparation and follow-up review |
