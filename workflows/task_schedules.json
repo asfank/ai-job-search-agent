@@ -1,0 +1,26 @@
+{
+  "description": "Illustrative task schedule; does not start background execution.",
+  "timezone": "Etc/UTC",
+  "tasks": [
+    {
+      "name": "Job Opening Watch",
+      "rrule": "FREQ=HOURLY;INTERVAL=3",
+      "purpose": "Role discovery, qualification and authorized application queue"
+    },
+    {
+      "name": "Hiring Decision-Maker Watch",
+      "rrule": "FREQ=DAILY;BYHOUR=14;BYMINUTE=0",
+      "purpose": "Verified hiring-contact discovery"
+    },
+    {
+      "name": "Outreach Reply Monitor",
+      "rrule": "FREQ=HOURLY;INTERVAL=4",
+      "purpose": "Reply and receipt monitoring"
+    },
+    {
+      "name": "Daily Campaign Review",
+      "rrule": "FREQ=DAILY;BYHOUR=17;BYMINUTE=30",
+      "purpose": "Evidence reconciliation and next actions"
+    }
+  ]
+}
