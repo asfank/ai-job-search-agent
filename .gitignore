@@ -9,3 +9,9 @@ reports/
 *.pdf
 *.pem
 *.key
+*.sqlite
+*.sqlite3
+*.db
+profile.local.json
+plans.local.json
+smtp.local.json
