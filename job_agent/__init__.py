@@ -1,2 +1,2 @@
-"""Evidence-first job application queue prototype."""
-__version__ = "1.0.0"
+"""Evidence-first job application workflow prototype."""
+__version__ = "2.0.0"

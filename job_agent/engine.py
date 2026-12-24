@@ -115,6 +115,8 @@ def evaluate(job: dict[str, Any], policy: dict[str, Any],
             held.append("Remote country eligibility unverified")
         elif norm(policy["country"]) not in countries and job.get("global_eligible") is not True:
             excluded.append("Country not eligible for remote hire")
+    elif location in {"", "unknown"}:
+        held.append("Work mode not verified")
     elif norm(employer) not in {norm(x) for x in policy.get("onsite_exceptions", [])}:
         excluded.append("Not remote; no approved exception")
     equipment = norm(job.get("equipment"))
